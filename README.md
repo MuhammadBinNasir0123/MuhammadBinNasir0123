@@ -2,8 +2,6 @@
 
 Turning messy data into reliable insights with analytics, AI, and automation. I clean and analyze data, build dashboards, and design automated reporting workflows that check their own work.
 
-Open to new opportunities. Reach me through the links below.
-
 ---
 
 ## Featured Projects
